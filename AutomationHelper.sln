@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Helper", "Helper\Helper.csproj", "{F416AA00-D686-4A81-A3DA-7C82FC23DB92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoHelper", "AutoHelper\AutoHelper.csproj", "{074F3E7C-2B7C-402E-A54A-2FCA3454143B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F416AA00-D686-4A81-A3DA-7C82FC23DB92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F416AA00-D686-4A81-A3DA-7C82FC23DB92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F416AA00-D686-4A81-A3DA-7C82FC23DB92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F416AA00-D686-4A81-A3DA-7C82FC23DB92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{074F3E7C-2B7C-402E-A54A-2FCA3454143B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{074F3E7C-2B7C-402E-A54A-2FCA3454143B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{074F3E7C-2B7C-402E-A54A-2FCA3454143B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{074F3E7C-2B7C-402E-A54A-2FCA3454143B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20E667B1-4205-4394-B21C-D9258AA61242}
+	EndGlobalSection
+EndGlobal
